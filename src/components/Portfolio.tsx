@@ -8,7 +8,7 @@ import hamburguer from '@/assets/hamburgueria.jpg';
 import HoM from '@/assets/HoM.jpg';
 import rotaCerta from '@/assets/rotacerta.jpg';
 
-const LINKEDIN = 'https://www.linkedin.com/in/danilo-vaz-3442bb2b0';
+const LINKEDIN = 'https://www.linkedin.com/in/danilo-vaz-dev';
 const GITHUB = 'https://github.com/danilovaz7';
 const EMAIL = 'danilovaz06dv@gmail.com';
 
@@ -26,15 +26,15 @@ const languages = [
 ];
 
 const stack = [
-  'React', 'Next.js', 'TypeScript', 'Node.js', 'Express', 'Socket.IO', 'Tailwind CSS', 'PostgreSQL', 'MySQL',
+  'React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'FastAPI', 'Express', 'Socket.IO', 'Tailwind CSS', 'PostgreSQL', 'MySQL',
   'MongoDB', 'Redis', 'Docker', 'Power BI', 'Power Apps', 'Power Automate', 'WordPress', 'Git', 'Vercel',
 ];
 
 const skillGroups = [
   { icon: Code2, title: 'Front-end', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'React Native', 'Tailwind CSS', 'HTML e CSS', 'Design responsivo'], tone: 'tile-mint', span: 'md:col-span-2' },
-  { icon: Server, title: 'Back-end', items: ['Node.js', 'Express', 'APIs REST', 'Socket.IO', 'JWT', 'Sequelize'], note: 'Noções de Java, PHP e Python', tone: 'tile-dark', span: '' },
+  { icon: Server, title: 'Back-end', items: ['Node.js', 'Express', 'Python', 'FastAPI', 'PHP', 'APIs REST', 'Socket.IO', 'JWT'], note: 'Noções de Java', tone: 'tile-dark', span: '' },
   { icon: Database, title: 'Banco de dados', items: ['SQL', 'PostgreSQL', 'MySQL', 'SQL Server', 'MongoDB', 'Redis', 'Modelagem'], tone: 'tile-dark', span: '' },
-  { icon: Workflow, title: 'Dados e automação', items: ['Power BI (DAX, Power Query)', 'Power Apps', 'Power Automate', 'Excel', 'WordPress'], tone: 'tile-sand', span: 'md:col-span-2' },
+  { icon: Workflow, title: 'Dados, IA e automação', items: ['Power BI (DAX, Power Query)', 'Power Apps', 'Power Automate', 'Google Gemini (LLMs)', 'OCR', 'Excel', 'WordPress'], tone: 'tile-sand', span: 'md:col-span-2' },
   { icon: Wrench, title: 'DevOps e dia a dia', items: ['Git e GitHub', 'Docker', 'Vercel', 'CI/CD', 'Testes', 'Figma', 'Scrum', 'Kanban', 'Cursor'], tone: 'tile-sage', span: 'md:col-span-2' },
 ];
 
@@ -48,6 +48,7 @@ type Project = {
   link?: string;
   github?: string;
   note?: string;
+  art?: string[];
 };
 
 const featured: Project = {
@@ -64,10 +65,17 @@ const featured: Project = {
 
 const projects: Project[] = [
   {
+    title: 'Veritas AI',
+    kind: 'TCC da Fatec (aprovado) · IA generativa',
+    description: 'Lê o PDF de um processo trabalhista, acha sozinho as páginas de cartão de ponto e holerite, extrai os dados com IA e entrega os arquivos prontos para o PJe-Calc, sem guardar dados pessoais. Feito em equipe de 4.',
+    tech: ['Python', 'FastAPI', 'Google Gemini', 'OCR'],
+    art: ['PDF do processo', 'OCR', 'Gemini', 'Cartão de ponto', 'Holerite', 'PJe-Calc'],
+  },
+  {
     title: 'Play2Learn',
     kind: 'TCC do técnico · gamificação',
-    description: 'Quiz multiplayer em tempo real com salas, chat e ranking por elos, e um painel de desempenho para os professores. Fiz o banco e a API.',
-    tech: ['React', 'TypeScript', 'Node.js', 'Socket.IO', 'Docker'],
+    description: 'Quiz multiplayer em tempo real com salas, chat e ranking por elos, e um painel de desempenho para os professores. Fiz o banco e a API. Piloto com 16 alunos e 88% de satisfação.',
+    tech: ['React', 'TypeScript', 'Node.js', 'Socket.IO', 'MySQL'],
     github: 'https://github.com/danilovaz7/tccFront',
   },
   {
@@ -103,17 +111,17 @@ const projects: Project[] = [
 
 const experience = [
   {
-    period: 'mar 2026 – hoje',
+    period: 'mar 2026 – dez 2026',
     role: 'Estagiário de Operações Portuárias',
     place: 'DP World Santos',
-    text: 'Apps em Power Apps usados pelos operadores do porto, automações em Power Automate ligadas à atracação dos navios e dashboards em Power BI com DAX e Power Query.',
+    text: 'Criei o app de horários de atracação (Power Apps + Power Automate), que substituiu a troca de horários por WhatsApp e avisa o time no Teams na hora. Automatizei o relatório diário de eficiência dos operadores, 75% mais rápido, e fiz dashboards em Power BI.',
   },
   {
     period: 'jul 2025 – hoje',
     role: 'Desenvolvedor Full Stack (freelance)',
     place: 'Kolmeia Network · Forumpsico',
     href: 'https://forumpsico.com.br',
-    text: 'Construí quase toda a plataforma de cursos de psicologia por assinatura com o professor responsável: cadastro, pagamento das assinaturas, formulários, plugins e tradução. Já tem alunos ativos.',
+    text: 'Desenvolvo, em parceria com o responsável técnico, a plataforma de cursos de psicologia por assinatura: cadastro, pagamento das assinaturas, formulários, plugins e tradução. Em uso por alunos reais.',
   },
   {
     period: 'nov 2025 – mar 2026',
@@ -124,8 +132,8 @@ const experience = [
 ];
 
 const education = [
-  { when: 'até dez 2026', title: 'Análise e Desenvolvimento de Sistemas', place: 'Fatec Rubens Lara' },
-  { when: '2023 – 2025', title: 'Técnico em Desenvolvimento de Sistemas', place: 'Liceu Santista' },
+  { when: 'concluído em dez 2026', title: 'Tecnólogo em Análise e Desenvolvimento de Sistemas', place: 'Fatec Rubens Lara' },
+  { when: 'concluído em 2025', title: 'Técnico em Desenvolvimento de Sistemas', place: 'Liceu Santista' },
   { when: '109 h', title: 'Desenvolvimento Web Completo', place: 'Udemy' },
 ];
 
@@ -168,8 +176,8 @@ const RouteMap = () => (
 );
 
 /* Arte do Play2Learn: os elos do jogo, do aprendiz ao brilhante */
-const EloArt = () => {
-  const elos = ['Aprendiz', 'Regular', 'Estudioso', 'Exemplar', 'Avançado', 'Brilhante'];
+const EloArt = ({ items }: { items?: string[] }) => {
+  const elos = items ?? ['Aprendiz', 'Regular', 'Estudioso', 'Exemplar', 'Avançado', 'Brilhante'];
   return (
     <div className="elo-art" aria-hidden="true">
       {elos.map((e, i) => (
@@ -272,8 +280,8 @@ const Portfolio = () => {
               <span className="hero-sub">Faço sistemas web que resolvem problema de verdade.</span>
             </h1>
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-fog">
-              Desenvolvedor full stack em Santos. De dia, construo apps e dashboards para a operação do porto na DP World.
-              No resto do tempo, crio projetos como os que você vai ver aqui embaixo.
+              Desenvolvedor full stack em Santos, formado em ADS pela Fatec. Na DP World, criei apps, automações e
+              dashboards para a operação do porto. Hoje desenvolvo a Forumpsico como freelancer e crio projetos como os daqui de baixo.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#projetos" className="btn-mint">Ver projetos</a>
@@ -327,8 +335,8 @@ const Portfolio = () => {
               <li className="flex gap-3">
                 <Briefcase className="mt-0.5 h-5 w-5 shrink-0 text-pine" aria-hidden="true" />
                 <div>
-                  <p className="font-display font-bold leading-tight">Estágio na DP World</p>
-                  <p className="text-sm text-night/70">Power Apps, Power Automate e Power BI</p>
+                  <p className="font-display font-bold leading-tight">Disponível para começar já</p>
+                  <p className="text-sm text-night/70">Dev júnior ou dados, híbrido ou remoto</p>
                 </div>
               </li>
               <li className="flex gap-3">
@@ -341,8 +349,8 @@ const Portfolio = () => {
               <li className="flex gap-3">
                 <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-pine text-[0.6rem] font-bold text-white" aria-hidden="true">F</span>
                 <div>
-                  <p className="font-display font-bold leading-tight">Último semestre na Fatec</p>
-                  <p className="text-sm text-night/70">Formatura em dezembro de 2026</p>
+                  <p className="font-display font-bold leading-tight">Formado em ADS pela Fatec</p>
+                  <p className="text-sm text-night/70">TCC Veritas AI aprovado em dezembro de 2026</p>
                 </div>
               </li>
             </ul>
@@ -417,7 +425,7 @@ const Portfolio = () => {
                   {p.image ? (
                     <img src={p.image} alt={p.imageAlt} loading="lazy" className="h-full w-full object-cover object-left-top" />
                   ) : (
-                    <EloArt />
+                    <EloArt items={p.art} />
                   )}
                 </div>
                 <div className="mt-5">
